@@ -83,3 +83,13 @@ public class Calculadora {
     }
 }
 ```
+
+### Video Aulas
+- https://www.youtube.com/watch?v=EuxmbXZCFVQ&list=PLHz_AreHm4dkI2ZdjTwZA4mPMxWTfNSpR&index=30&ab_channel=CursoemV%C3%ADdeo
+
+### Bibliografia 
+
+- **DevMedia - Métodos**: [https://www.devmedia.com.br/metodos/7348](https://www.devmedia.com.br/metodos/7348)
+- **UFSCAR - Métodos**: [https://www.dm.ufscar.br/~waldeck/curso/java/part24.html](https://www.dm.ufscar.br/~waldeck/curso/java/part24.html)
+
+
