@@ -42,6 +42,10 @@ Pessoa pessoa = new Pessoa();
 - **Manipulação com Métodos**: Objetos de tipos de referência podem ter métodos que alteram seu estado ou comportamento. Quando você altera um objeto de tipo referência, você está alterando o estado do objeto na memória.
 - **Null**: Variáveis de referência podem ser **nulas**. Ou seja, podem não apontar para nenhum objeto em memória, enquanto variáveis primitivos nunca podem ser nulas.
 
+## Video Aulas
+- https://www.youtube.com/watch?v=2ckX4M3ocdQ&ab_channel=Sharpax
+- https://www.youtube.com/watch?v=JEAQeT7YGs4&ab_channel=CursoemV%C3%ADdeo
+
 ### Bibliografia 
 
 - **Oracle Docs - Java Primitive Data Types**: [https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
