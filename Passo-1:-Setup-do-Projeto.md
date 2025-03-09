@@ -8,11 +8,15 @@ Neste passso estarão descritos os requisitos para iniciar o projeto.
 
 ## **Configuração do Github**:
 1. Instale as ferramentas caso não as tenha
+
 2. Acesse o projeto principal: https://github.com/Alefros/java-javastore
+
 3. Marque o projeto como favorito
 > ![image](https://github.com/user-attachments/assets/11cdf815-9f71-4698-9ea2-766f2260d9ae)
 
 4. Faça o _fork_ do projeto para seu Github
+> ![image](https://github.com/user-attachments/assets/f003ace9-609c-4012-bc24-da48bfa49700)
+
 5. Faça o clone do projeto para sua máquina
 
 
