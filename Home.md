@@ -1,1 +1,1 @@
-Welcome to the java-javastore wiki!
+Este projeto tem como objetivo ensinar Orientação à Objetos de forma prática, usando JAVA.
