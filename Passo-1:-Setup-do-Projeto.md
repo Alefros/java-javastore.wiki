@@ -1,7 +1,7 @@
 Neste passso estarão descritos os requisitos para iniciar o projeto.
 
-# Teste
+# **Ferramentas necessárias**:
 
-## Teste2
+* VSCode: https://code.visualstudio.com/docs/?dv=win64user
+* JDK: https://www.oracle.com/br/java/technologies/downloads/#jdk23-windows
 
-### Teste3
