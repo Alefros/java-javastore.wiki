@@ -1,4 +1,4 @@
-Welcome to the java-javabank wiki!
+Neste passso estarão descritos os requisitos para iniciar o projeto.
 
 # Teste
 
