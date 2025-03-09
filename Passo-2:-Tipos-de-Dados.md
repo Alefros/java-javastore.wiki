@@ -47,4 +47,4 @@ Pessoa pessoa = new Pessoa();
 - **Oracle Docs - Java Primitive Data Types**: [https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
 - **Java Programming - Types and Variables**: [https://www.geeksforgeeks.org/data-types-in-java/](https://www.geeksforgeeks.org/data-types-in-java/)
 - **Java - Primitive Types**: [https://www.w3schools.com/java/java_data_types.asp](https://www.w3schools.com/java/java_data_types.asp)
-- **UFSCAR - Como o Java Trata Dados com seus Tipos**: [https://www.dm.ufscar.br/~waldeck/curso/java/part22.html)
+- **UFSCAR - Como o Java Trata Dados com seus Tipos**: [https://www.dm.ufscar.br/~waldeck/curso/java/part22.html](https://www.dm.ufscar.br/~waldeck/curso/java/part22.html)
