@@ -19,4 +19,7 @@ Neste passso estarão descritos os requisitos para iniciar o projeto.
 
 5. Faça o clone do projeto para sua máquina
 
+6. Execute o projeto de acordo com o descrito em https://github.com/Alefros/java-javastore?tab=readme-ov-file#java-javastore---sistema-de-gest%C3%A3o-de-loja-virtual-em-java
+
+
 
