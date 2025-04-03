@@ -157,12 +157,12 @@ public class Main {
 
 
 ### Video Aulas
-- https://www.youtube.com/watch?v=EuxmbXZCFVQ&list=PLHz_AreHm4dkI2ZdjTwZA4mPMxWTfNSpR&index=30&ab_channel=CursoemV%C3%ADdeo
+- https://www.youtube.com/watch?v=n1VZFmjuhqg
 
 ### Bibliografia 
 
 - **Unicamp - Classes**: [https://www.dca.fee.unicamp.br/cursos/PooJava/classes/conceito.html](https://www.dca.fee.unicamp.br/cursos/PooJava/classes/conceito.html)
 - **UFSCAR - Classes**: [https://www.dm.ufscar.br/~waldeck/curso/java/part27.html](https://www.dm.ufscar.br/~waldeck/curso/java/part27.html)
-
+- **DIO - Classes**:[https://www.dio.me/articles/descomplicando-de-vez-o-que-sao-classes](https://www.dio.me/articles/descomplicando-de-vez-o-que-sao-classes)
 
 
