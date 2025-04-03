@@ -155,6 +155,14 @@ public class Main {
 }
 ```
 
-## Conclusão
-Neste artigo, exploramos o conceito de classes em Java utilizando um exemplo prático de um sistema de gestão de loja. Através das classes `Produto`, `Loja` e `Main`, demonstramos como organizar um programa de forma estruturada e orientada a objetos. Com essa abordagem, o código se torna mais modular, reutilizável e de fácil manutenção.
+
+### Video Aulas
+- https://www.youtube.com/watch?v=EuxmbXZCFVQ&list=PLHz_AreHm4dkI2ZdjTwZA4mPMxWTfNSpR&index=30&ab_channel=CursoemV%C3%ADdeo
+
+### Bibliografia 
+
+- **Unicamp - Classes**: [https://www.dca.fee.unicamp.br/cursos/PooJava/classes/conceito.html](https://www.dca.fee.unicamp.br/cursos/PooJava/classes/conceito.html)
+- **UFSCAR - Classes**: [https://www.dm.ufscar.br/~waldeck/curso/java/part27.html](https://www.dm.ufscar.br/~waldeck/curso/java/part27.html)
+
+
 
